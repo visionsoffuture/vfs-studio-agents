@@ -64,3 +64,16 @@ class Pipeline(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,"exceeds"):
                 render(self.p,root,root/"bad.mp4")
 
+class Scratch(unittest.TestCase):
+    def test_offline_voice(self):
+        import importlib.util, subprocess, sys, wave
+        if not importlib.util.find_spec("espeakng_loader"):
+            self.skipTest("optional voice package")
+        with tempfile.TemporaryDirectory() as tmp:
+            for lang,line in [("ka","როგორ ხარ?"),("en-us","How are you?")]:
+                src=Path(tmp,lang+".txt")
+                dst=src.with_suffix(".wav")
+                src.write_text(line,encoding="utf8")
+                subprocess.run([sys.executable,"scratch_voice.py",lang,src,dst],check=True,timeout=20)
+                with wave.open(str(dst)) as audio:
+                    self.assertGreater(audio.getnframes(),audio.getframerate()/5)
