@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "project": "demo",
+  "role": "director",
+  "status": "ready",
+  "data": {
+    "primary": "A"
+  }
+}

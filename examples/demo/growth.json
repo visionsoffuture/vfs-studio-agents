@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "project": "demo",
+  "role": "growth",
+  "status": "ready",
+  "data": {
+    "account": "demo"
+  }
+}

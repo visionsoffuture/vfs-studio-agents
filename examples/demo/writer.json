@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "project": "demo",
+  "role": "writer",
+  "status": "ready",
+  "data": {
+    "hooks": {
+      "A": "Still waiting?",
+      "B": "Your friend too?",
+      "C": "Two taps. Then silence.",
+      "D": "One more try.",
+      "E": "Remember our radio?"
+    },
+    "body": [
+      [
+        2,
+        5,
+        "A watches the dial",
+        "Can you hear it?"
+      ]
+    ]
+  }
+}

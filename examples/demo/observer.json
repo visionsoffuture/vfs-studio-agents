@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "project": "demo",
+  "role": "observer",
+  "status": "ready",
+  "data": {
+    "selected": "hand hesitates"
+  }
+}

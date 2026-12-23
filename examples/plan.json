@@ -1,0 +1,98 @@
+{
+  "fps": 25,
+  "frames": 125,
+  "size": [
+    360,
+    640
+  ],
+  "cast": {
+    "A": {
+      "traits": [
+        "blue scarf"
+      ],
+      "voice": "take1"
+    },
+    "B": {
+      "traits": [
+        "green hat"
+      ],
+      "voice": "take2"
+    }
+  },
+  "shots": [
+    {
+      "file": "a.mp4",
+      "in": 0,
+      "length": 50,
+      "start": "seated",
+      "end": "standing",
+      "traits": {
+        "A": [
+          "blue scarf"
+        ],
+        "B": [
+          "green hat"
+        ]
+      },
+      "objects": [
+        "radio",
+        "plate"
+      ],
+      "plate": [
+        "radio"
+      ],
+      "refs": [
+        "plate"
+      ],
+      "forbid": [
+        "snow",
+        "თოვლ",
+        "cake"
+      ],
+      "prompt": "Dry room. A stands.",
+      "camera": "locked"
+    },
+    {
+      "file": "b.mp4",
+      "in": 0,
+      "length": 75,
+      "start": "standing",
+      "end": "standing",
+      "traits": {
+        "A": [
+          "blue scarf"
+        ]
+      },
+      "objects": [
+        "radio"
+      ],
+      "plate": [
+        "radio"
+      ],
+      "refs": [],
+      "forbid": [
+        "snow"
+      ],
+      "prompt": "A watches the radio.",
+      "camera": "locked",
+      "local_light": "post"
+    }
+  ],
+  "audio": [
+    {
+      "actor": "A",
+      "voice": "take1",
+      "file": "voice.wav",
+      "at": 5,
+      "until": 100,
+      "gain": -2
+    }
+  ],
+  "cues": [
+    [
+      5,
+      65,
+      "Can you hear it?"
+    ]
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "VFS Check example",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "studio.py",
+        "check",
+        "examples/demo"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "VFS Demo analytics",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "studio.py",
+        "report",
+        "examples/demo.csv"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "VFS Tests",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "-m",
+        "unittest",
+        "-v"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}
