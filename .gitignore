@@ -1,0 +1,16 @@
+runs/
+private/
+.env*
+__pycache__/
+*.pyc
+.venv/
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.flac
+*.jpg
+*.png
+*.zip
+*.key
+*.pem
