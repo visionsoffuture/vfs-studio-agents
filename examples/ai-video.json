@@ -1,0 +1,147 @@
+{
+  "project": "paper-boat",
+  "scene": 1,
+  "fps": 24,
+  "frames": 288,
+  "size": [
+    1080,
+    1920
+  ],
+  "cast": {
+    "maker": {
+      "traits": [
+        "short dark curls",
+        "green jacket"
+      ],
+      "voice": "licensed-demo",
+      "views": {
+        "front": "refs/front.png",
+        "three_quarter": "refs/three-quarter.png",
+        "profile": "refs/profile.png",
+        "back": "refs/back.png"
+      }
+    }
+  },
+  "locks": {
+    "model": "approved-model-revision",
+    "seed": 907,
+    "style_ref": "refs/style.png",
+    "lora": null
+  },
+  "shots": [
+    {
+      "length": 144,
+      "start": "boat on table",
+      "end": "boat raised",
+      "traits": {
+        "maker": [
+          "short dark curls",
+          "green jacket"
+        ]
+      },
+      "plate": [
+        "table"
+      ],
+      "refs": [
+        "paper boat"
+      ],
+      "objects": [
+        "table",
+        "paper boat"
+      ],
+      "forbid": [
+        "snow"
+      ],
+      "first": "refs/a-start.png",
+      "last": "refs/a-end.png",
+      "visual": {
+        "subject": "Maker in a green jacket",
+        "action": "Lifts one paper boat with both hands",
+        "environment": "Dry studio beside an open window",
+        "camera": "MS, 35mm, eye level, slow dolly forward",
+        "lighting": "Warm diffuse key from left, stable cool fill",
+        "style": "Hand-painted animation with indigo shadows"
+      },
+      "negative": [
+        "extra fingers",
+        "duplicate boat"
+      ],
+      "motion": {
+        "anticipation": 12,
+        "contact": 36,
+        "settle": 98,
+        "protect": "window and table",
+        "brush": "hands and boat after contact"
+      },
+      "line": {
+        "actor": "maker",
+        "text": "Look what I made.",
+        "mode": "tts",
+        "local_file": "audio/line.wav",
+        "visible": true,
+        "at": 48,
+        "until": 116,
+        "mouth": [
+          48,
+          116
+        ],
+        "gain": -2
+      },
+      "foley": {
+        "text": "Soft paper fold",
+        "local_file": "audio/fold.wav",
+        "gain": -12
+      }
+    },
+    {
+      "length": 144,
+      "start": "boat raised",
+      "end": "boat in profile",
+      "traits": {
+        "maker": [
+          "short dark curls",
+          "green jacket"
+        ]
+      },
+      "plate": [
+        "table"
+      ],
+      "refs": [
+        "paper boat"
+      ],
+      "objects": [
+        "table",
+        "paper boat"
+      ],
+      "forbid": [
+        "snow"
+      ],
+      "first": "refs/a-end.png",
+      "last": "refs/b-end.png",
+      "visual": {
+        "subject": "The same maker holding one paper boat",
+        "action": "Turns the bow toward the window",
+        "environment": "Same dry studio",
+        "camera": "ECU, 85mm, locked",
+        "lighting": "Warm diffuse key from left, stable cool fill",
+        "style": "Hand-painted animation with indigo shadows"
+      },
+      "negative": [
+        "extra fingers",
+        "duplicate boat"
+      ],
+      "motion": {
+        "anticipation": 18,
+        "contact": 50,
+        "settle": 105,
+        "protect": "window and table",
+        "brush": "boat and fingertips"
+      },
+      "foley": {
+        "text": "Light rustle of paper",
+        "local_file": "audio/rustle.wav",
+        "gain": -12
+      }
+    }
+  ]
+}
