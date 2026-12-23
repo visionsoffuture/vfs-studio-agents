@@ -1,0 +1,215 @@
+[
+  {
+    "id": "video_preproduction",
+    "skill": "vfs-video-preproduction",
+    "roles": [
+      "writer",
+      "director"
+    ],
+    "reuse": [
+      "vfs-hooks",
+      "vfs-emotion",
+      "vfs-blocking",
+      "vfs-timing"
+    ],
+    "description": "Break approved scripts into 5–10 second animatic shots for AI video, anime or animation."
+  },
+  {
+    "id": "visual_prompt_craft",
+    "skill": "vfs-visual-prompt-craft",
+    "roles": [
+      "prompt"
+    ],
+    "reuse": [
+      "vfs-references",
+      "vfs-preflight"
+    ],
+    "description": "Build a six-part visual prompt and provider-aware artifact controls for an AI shot."
+  },
+  {
+    "id": "visual_consistency",
+    "skill": "vfs-visual-consistency",
+    "roles": [
+      "continuity",
+      "prompt"
+    ],
+    "reuse": [
+      "vfs-identity",
+      "vfs-props",
+      "vfs-match",
+      "vfs-references",
+      "vfs-repair"
+    ],
+    "description": "Lock character and environment references and first/last keyframes before I2V."
+  },
+  {
+    "id": "motion_physics_control",
+    "skill": "vfs-motion-physics-control",
+    "roles": [
+      "director",
+      "prompt"
+    ],
+    "reuse": [
+      "vfs-blocking",
+      "vfs-effects",
+      "vfs-match"
+    ],
+    "description": "Plan camera rigs, Motion Brush, motion transfer and physically credible animation."
+  },
+  {
+    "id": "audio_lipsync_pipeline",
+    "skill": "vfs-audio-lipsync-pipeline",
+    "roles": [
+      "voice",
+      "sync",
+      "sound"
+    ],
+    "reuse": [
+      "vfs-casting",
+      "vfs-record",
+      "vfs-georgian",
+      "vfs-alignment",
+      "vfs-timing",
+      "vfs-lips",
+      "vfs-foley",
+      "vfs-mix",
+      "vfs-silence"
+    ],
+    "description": "Coordinate AI speech, visible articulation, effects and dialogue-first mixing."
+  },
+  {
+    "id": "video_postproduction",
+    "skill": "vfs-video-postproduction",
+    "roles": [
+      "editor",
+      "captions",
+      "sound"
+    ],
+    "reuse": [
+      "vfs-assembly",
+      "vfs-repair",
+      "vfs-effects",
+      "vfs-subtitles",
+      "vfs-typography",
+      "vfs-mix"
+    ],
+    "description": "Finish generated footage and export H.264/AAC master or Meta web delivery."
+  },
+  {
+    "id": "video_pipeline_qa",
+    "skill": "vfs-video-pipeline-qa",
+    "roles": [
+      "qc",
+      "critic"
+    ],
+    "reuse": [
+      "vfs-preflight",
+      "vfs-video-qc",
+      "vfs-review",
+      "vfs-learning",
+      "vfs-release"
+    ],
+    "description": "Coordinate API stages, bounded VLM corrections, versioned shot files and final mux."
+  },
+  {
+    "id": "local_ffmpeg_engine",
+    "skill": "vfs-local-ffmpeg-engine",
+    "roles": [
+      "editor",
+      "sound"
+    ],
+    "reuse": [
+      "vfs-assembly",
+      "vfs-mix",
+      "vfs-effects",
+      "vfs-video-postproduction"
+    ],
+    "description": "Extract, trim, join, retime, rotate, mux and encode media locally."
+  },
+  {
+    "id": "local_comfyui_bridge",
+    "skill": "vfs-local-comfyui-bridge",
+    "roles": [
+      "prompt",
+      "continuity"
+    ],
+    "reuse": [
+      "vfs-visual-consistency",
+      "vfs-references",
+      "vfs-identity"
+    ],
+    "description": "Queue reviewed offline ComfyUI graphs for Flux, SDXL, ControlNet and masked repairs."
+  },
+  {
+    "id": "local_video_upscaler",
+    "skill": "vfs-local-video-upscaler",
+    "roles": [
+      "editor",
+      "qc"
+    ],
+    "reuse": [
+      "vfs-video-postproduction",
+      "vfs-video-qc"
+    ],
+    "description": "Upscale accepted animation locally using Real-ESRGAN anime or Waifu2x."
+  },
+  {
+    "id": "local_frame_interpolator",
+    "skill": "vfs-local-frame-interpolator",
+    "roles": [
+      "editor",
+      "qc"
+    ],
+    "reuse": [
+      "vfs-motion-physics-control",
+      "vfs-video-postproduction"
+    ],
+    "description": "Use local RIFE NCNN Vulkan to raise animation fps without purchasing interpolation."
+  },
+  {
+    "id": "local_audio_toolkit",
+    "skill": "vfs-local-audio-toolkit",
+    "roles": [
+      "voice",
+      "sound"
+    ],
+    "reuse": [
+      "vfs-record",
+      "vfs-georgian",
+      "vfs-foley",
+      "vfs-mix"
+    ],
+    "description": "Local TTS and FFmpeg sidechain auto-ducking for speech over music. Alias local_tts_and_audio.",
+    "aliases": [
+      "local_tts_and_audio"
+    ]
+  },
+  {
+    "id": "local_lipsync_runner",
+    "skill": "vfs-local-lipsync-runner",
+    "roles": [
+      "sync",
+      "voice"
+    ],
+    "reuse": [
+      "vfs-lips",
+      "vfs-alignment",
+      "vfs-timing"
+    ],
+    "description": "Use a local MuseTalk installation for a visible speaking turn."
+  },
+  {
+    "id": "local_vision_qa",
+    "skill": "vfs-local-vision-qa",
+    "roles": [
+      "qc",
+      "continuity"
+    ],
+    "reuse": [
+      "vfs-video-qc",
+      "vfs-review",
+      "vfs-learning"
+    ],
+    "description": "Mandatory local Ollama image checks for faces, fingers, composition, style and motion."
+  }
+]
